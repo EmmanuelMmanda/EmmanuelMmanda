@@ -1,5 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="390" height="98" viewBox="0 0 390 98" role="img" aria-labelledby="t d">
-<title id="t">MeBOT</title><desc id="d">Source-linked reading. See the Android app.</desc>
-<style>text{font-family:Figtree,"Segoe UI",Arial,sans-serif}.mono{font-family:ui-monospace,"DejaVu Sans Mono",monospace}.h{font-weight:700}.k{font-weight:700;letter-spacing:1.5px}.num{font-variant-numeric:tabular-nums}</style>
-<rect x="1" y="1" width="388" height="96" rx="12" fill="#293756" stroke="#b9c6eb" stroke-width="1.6"/><text x="17" y="21" class="mono k" fill="#b9c6eb" font-size="11">02 / READ</text><g transform="translate(135,9) scale(1.2)" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="133" y="24" width="45" height="42" rx="5" stroke="#869bc9"/><rect x="144" y="15" width="43" height="43" rx="5" stroke="#c3d4f9" fill="#34476b"/><path d="M152 28h15m-15 8h25m-25 8h17" stroke="#bacce7"/><path d="M181 19h14v25l-7-5-7 5z" fill="#fac28f" stroke="#fac28f"/></g><text x="16" y="52" font-size="24" font-weight="700" fill="#fff8ed" letter-spacing="-.7">MeBOT</text><path stroke="#b9c6eb" opacity=".42" d="M17 63h196"/><text x="17" y="83" fill="#efbe8f" font-size="13.5" font-weight="600">See the Android app</text><path d="m200 82 8-8m-7 0h7v7" stroke="#efbe8f" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="85" viewBox="0 0 390 85" role="img" aria-labelledby="t d">
+<title id="t">MeBOT</title><desc id="d">See the Android app.</desc>
+<style>text{font-family:Figtree,"Segoe UI",Arial,sans-serif}</style>
+<rect x="1" y="1" width="388" height="83" rx="10" fill="#293756" stroke="#b9c6eb" stroke-opacity=".8" stroke-width="1.5"/>
+<g transform="translate(172,-1) scale(1.03)" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="133" y="24" width="45" height="42" rx="5" stroke="#869bc9"/><rect x="144" y="15" width="43" height="43" rx="5" stroke="#c3d4f9" fill="#34476b"/><path d="M152 28h15m-15 8h25m-25 8h17" stroke="#bacce7"/><path d="M181 19h14v25l-7-5-7 5z" fill="#fac28f" stroke="#fac28f"/></g>
+<text x="16" y="37" font-size="24" font-weight="700" fill="#fff8ed" letter-spacing="-.45">MeBOT</text>
+<text x="16" y="62" fill="#efbe8f" font-size="14" font-weight="600">See the Android app</text>
+<path d="M16 72h226" fill="none" stroke="#b9c6eb" opacity=".38" />
+<path d="m199 59 8-8m-7 0h7v7" stroke="#efbe8f" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

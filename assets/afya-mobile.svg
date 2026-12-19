@@ -1,5 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="390" height="98" viewBox="0 0 390 98" role="img" aria-labelledby="t d">
-<title id="t">Afya Maoni</title><desc id="d">Phone-based feedback. Read the case study.</desc>
-<style>text{font-family:Figtree,"Segoe UI",Arial,sans-serif}.mono{font-family:ui-monospace,"DejaVu Sans Mono",monospace}.h{font-weight:700}.k{font-weight:700;letter-spacing:1.5px}.num{font-variant-numeric:tabular-nums}</style>
-<rect x="1" y="1" width="388" height="96" rx="12" fill="#503646" stroke="#dfa7b5" stroke-width="1.6"/><text x="17" y="21" class="mono k" fill="#dfa7b5" font-size="11">03 / LISTEN</text><g transform="translate(135,9) scale(1.2)" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M136 21c-7 1-10 4-8 12 2 9 18 24 28 27 6 2 10-1 14-8l-10-6-5 5c-7-4-13-10-17-17l5-4z" stroke="#ffe5bb" fill="#6c4652"/><path d="M152 27q10 2 13 12m-11-20q16 3 19 19" stroke="#e8a4b6"/><path d="M177 54v-8m7 8V36m7 18V23m7 31V40" stroke="#f8d4a7"/></g><text x="16" y="52" font-size="24" font-weight="700" fill="#fff8ed" letter-spacing="-.7">Afya Maoni</text><path stroke="#dfa7b5" opacity=".42" d="M17 63h196"/><text x="17" y="83" fill="#f2d29d" font-size="13.5" font-weight="600">Read the case study</text><path d="m200 82 8-8m-7 0h7v7" stroke="#f2d29d" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="85" viewBox="0 0 390 85" role="img" aria-labelledby="t d">
+<title id="t">Afya Maoni</title><desc id="d">Read the case study.</desc>
+<style>text{font-family:Figtree,"Segoe UI",Arial,sans-serif}</style>
+<rect x="1" y="1" width="388" height="83" rx="10" fill="#503646" stroke="#dfa7b5" stroke-opacity=".8" stroke-width="1.5"/>
+<g transform="translate(172,-1) scale(1.03)" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M136 21c-7 1-10 4-8 12 2 9 18 24 28 27 6 2 10-1 14-8l-10-6-5 5c-7-4-13-10-17-17l5-4z" stroke="#ffe5bb" fill="#6c4652"/><path d="M152 27q10 2 13 12m-11-20q16 3 19 19" stroke="#e8a4b6"/><path d="M177 54v-8m7 8V36m7 18V23m7 31V40" stroke="#f8d4a7"/></g>
+<text x="16" y="37" font-size="24" font-weight="700" fill="#fff8ed" letter-spacing="-.45">Afya Maoni</text>
+<text x="16" y="62" fill="#f2d29d" font-size="14" font-weight="600">Read the case study</text>
+<path d="M16 72h226" fill="none" stroke="#dfa7b5" opacity=".38" />
+<path d="m199 59 8-8m-7 0h7v7" stroke="#f2d29d" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

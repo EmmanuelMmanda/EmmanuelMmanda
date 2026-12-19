@@ -1,5 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="224" height="136" viewBox="0 0 224 136" role="img" aria-labelledby="t d">
-<title id="t">Upeo Maabara</title><desc id="d">Interactive learning lab. Open the lab.</desc>
-<style>text{font-family:Figtree,"Segoe UI",Arial,sans-serif}.mono{font-family:ui-monospace,"DejaVu Sans Mono",monospace}.h{font-weight:700}.k{font-weight:700;letter-spacing:1.5px}.num{font-variant-numeric:tabular-nums}</style>
-<rect x="1" y="1" width="222" height="134" rx="12" fill="#103f37" stroke="#8cc8a6" stroke-width="1.6"/><text x="16" y="26" class="mono k" fill="#8cc8a6" font-size="11">01 / LEARN</text><g fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M128 42h14v-9h22m22 0h13v27h-15m-38 0h-18v-8" stroke="#99d9b5"/><circle cx="175" cy="33" r="11" fill="#f4d677" stroke="#f4d677"/><path d="m169 33 4 4 6-7m-9 15h10" stroke="#345a46"/><path d="M146 60h7m3-5v10m5-7v4h22" stroke="#b1d7bd"/><circle cx="128" cy="47" r="5" stroke="#99d9b5"/></g><text x="16" y="91" font-size="24" font-weight="700" fill="#fff8ed" letter-spacing="-.7">Upeo Maabara</text><path stroke="#8cc8a6" opacity=".42" d="M16 103h191"/><text x="16" y="122" fill="#f0d990" font-size="13.5" font-weight="600">Open the lab</text><path d="m191 120 8-8m-7 0h7v7" stroke="#f0d990" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="96" viewBox="0 0 224 96" role="img" aria-labelledby="t d">
+<title id="t">Upeo Maabara</title><desc id="d">Try a circuit.</desc>
+<style>text{font-family:Figtree,"Segoe UI",Arial,sans-serif}</style>
+<rect x="1" y="1" width="222" height="94" rx="10" fill="#103f37" stroke="#8cc8a6" stroke-opacity=".8" stroke-width="1.5"/>
+<g transform="translate(88,9) scale(.6)" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M128 42h14v-9h22m22 0h13v27h-15m-38 0h-18v-8" stroke="#99d9b5"/><circle cx="175" cy="33" r="11" fill="#f4d677" stroke="#f4d677"/><path d="m171 33 2 2 4-4m-3 4v5m-4 5h10" stroke="#345a46"/><path d="M146 60h7m3-5v10m5-7v4h22" stroke="#b1d7bd"/><circle cx="128" cy="47" r="5" stroke="#99d9b5"/></g>
+<text x="16" y="43" font-size="21" font-weight="700" fill="#fff8ed" letter-spacing="-.45">Upeo Maabara</text>
+<text x="16" y="74" fill="#f0d990" font-size="14" font-weight="600">Try a circuit</text>
+<path d="M16 85h155" fill="none" stroke="#8cc8a6" opacity=".38" />
+<path d="m188 71 8-8m-7 0h7v7" stroke="#f0d990" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
