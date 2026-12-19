@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="178" viewBox="0 0 620 178" role="img" aria-labelledby="t d">
+<title id="t">Emmanuel Mmanda</title><desc id="d">AI and software engineer in Dar es Salaam, Tanzania. A call waveform and circuit traces connect to a mobile phone.</desc>
+<style>text{font-family:Figtree,"Segoe UI",Arial,sans-serif}.mono{font-family:ui-monospace,"DejaVu Sans Mono",monospace}.h{font-weight:700}.k{font-weight:700;letter-spacing:1.5px}.num{font-variant-numeric:tabular-nums}</style>
+<defs><pattern id="p" x="4" y="4" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#9addcc" opacity=".24"/></pattern><clipPath id="flag"><rect x="25" y="24" width="31" height="20" rx="3"/></clipPath></defs>
+<rect x="1" y="1" width="618" height="176" rx="18" fill="#102d36" stroke="#31606a" stroke-width="2"/>
+<path d="M369 1h232a18 18 0 0 1 18 18v140a18 18 0 0 1-18 18H369Z" fill="url(#p)"/>
+<g clip-path="url(#flag)"><path fill="#1aab66" d="M24 23h34v23H24z"/><path fill="#36aadb" d="M24 45l34-22v23H24z"/><path stroke="#f7d35d" stroke-width="10" d="M20 47l43-27"/><path stroke="#14282a" stroke-width="6.8" d="M20 47l43-27"/></g>
+<text x="67" y="40" fill="#b6e8dc" class="mono k" font-size="13">DAR ES SALAAM</text>
+<text x="24" y="102" fill="#f4f6ef" class="h" font-size="39" letter-spacing="-1.4">Emmanuel Mmanda</text>
+<text x="26" y="139" fill="#cae9e5" font-size="21">AI and software engineer</text>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="#68cbb2" stroke-width="2.2" d="M380 106h22l10-23 10 41 12-69 12 67 9-27h17q8 0 8-8V69q0-8 8-8h15"/><path stroke="#cfb96e" stroke-width="2" d="M394 148h47q6 0 9-4l14-19q4-5 11-5h28"/><path stroke="#88d5c5" stroke-width="2.8" fill="#143942" d="M514 29h49q9 0 9 9v102q0 9-9 9h-49q-9 0-9-9V38q0-9 9-9z"/><path stroke="#a8dbce" stroke-width="2" d="M529 38h19m-17 102h15"/><rect x="515" y="57" width="45" height="56" rx="5" fill="#214851" stroke="#47716e"/><path stroke="#f8d680" stroke-width="2.7" d="m524 82 9 8 18-19"/><path stroke="#66b8ae" stroke-width="1.5" d="M574 70h12l10-11m-21 49h15l12 12"/></g>
+<g fill="#f6d280" stroke="#17343c" stroke-width="2"><circle cx="380" cy="106" r="4"/><circle cx="394" cy="148" r="4"/><circle cx="596" cy="59" r="4"/><circle cx="602" cy="120" r="4"/></g>
+</svg>

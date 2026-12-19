@@ -1,21 +1,33 @@
-# Emmanuel Mmanda
+[![My calling card: Tanzania’s flag, a circuit trace and a phone. Open my portfolio.](assets/profile-card.svg)](https://emmanuelmmanda.com/)
 
-**AI and software engineer · Dar es Salaam, Tanzania**
+# 👋 Karibu, I’m Emmanuel Mmanda
 
-I build web and Android products and connect them to the systems people already use: payments, SMS, USSD and voice. I’m especially interested in software that works well in Kiswahili and on ordinary phones.
+I’m an AI and software engineer in Dar es Salaam, Tanzania. I build for the phone someone already has. Sometimes that means an Android app in Kiswahili; sometimes it means a USSD menu, an SMS or a phone call. My work connects web and mobile products to payments, voice and AI.
 
-[Portfolio](https://emmanuelmmanda.com/) · [AI engineering & consulting](https://emmanuelmmanda.com/ai-engineering) · [Email me](mailto:luneya17@gmail.com)
+*Turning thoughts into solutions, literally. 😉*
 
-## Selected work
+[🌍 Portfolio](https://emmanuelmmanda.com/) · [🧠 AI engineering & consulting](https://emmanuelmmanda.com/ai-engineering) · [✉️ Email me](mailto:luneya17@gmail.com)
 
-- **Upeo Maabara** — An interactive learning lab in Kiswahili. Explore how an electric circuit works, then try a different setup and see what changes. [Open Maabara](https://upeo.tz/maabara).
-- **MeBOT** — An Android app for finding, reading and saving stories with their sources. It works in English and Kiswahili, and reading doesn’t require an AI connection. [See the app](https://emmanuelmmanda.com/work/mebot) · [Browse the code](https://github.com/EmmanuelMmanda/MeBot).
-- **Afya Maoni** — Phone-based feedback for health services, with reporting that helps teams see what people are experiencing. [Read the case study](https://emmanuelmmanda.com/work/afya-maoni).
+## 🛠️ Three projects, up close
 
-[See more projects](https://emmanuelmmanda.com/work)
+<p>
+  <a href="https://upeo.tz/maabara"><picture><source media="(max-width: 620px)" srcset="assets/maabara-mobile.svg" /><img src="assets/maabara.svg" alt="Upeo Maabara: try an interactive electric circuit in Kiswahili." /></picture></a>
+  <a href="https://emmanuelmmanda.com/work/mebot"><picture><source media="(max-width: 620px)" srcset="assets/mebot-mobile.svg" /><img src="assets/mebot.svg" alt="MeBOT: see the Android app for reading and saving stories with their sources." /></picture></a>
+  <a href="https://emmanuelmmanda.com/work/afya-maoni"><picture><source media="(max-width: 620px)" srcset="assets/afya-mobile.svg" /><img src="assets/afya.svg" alt="Afya Maoni: read how people give health-service feedback using a phone." /></picture></a>
+</p>
 
-## Work with me
+💡 **Maabara** lets you change a circuit and see what happens. 📖 **MeBOT** keeps a story’s source with it, even when you save it for later. ☎️ **Afya Maoni** gives health teams a way to hear from the people using their services.
 
-I’m open to consulting and collaborations in Tanzania and internationally. If you’re bringing an AI prototype into daily use, building a mobile product or connecting software to an existing business system, [tell me what needs to work](mailto:luneya17@gmail.com).
+[MeBOT source & releases](https://github.com/EmmanuelMmanda/MeBot) · [All case studies](https://emmanuelmmanda.com/work)
 
-Outside work, I play piano and trumpet.
+## 📊 My public GitHub, in numbers
+
+[![GitHub snapshot, 19 December 2026: 39 public repositories. 15 numbered MeBOT releases include an Android APK. Laravel Obfs: 15 stars, 5 forks. Tanzania GeoData: 6 stars, 4 forks. USSD and SMS Voting: 3 stars, 3 forks.](assets/github-pulse.svg)](https://github.com/EmmanuelMmanda?tab=repositories)
+
+The APK count excludes previews and counts only [numbered MeBOT releases](https://github.com/EmmanuelMmanda/MeBot/releases) with an APK attached. Source repositories: [Laravel Obfs](https://github.com/EmmanuelMmanda/laravel-obfs) · [Tanzania GeoData](https://github.com/EmmanuelMmanda/Tanzania-GeoLocation-API-for-regions--districts-and-wards) · [USSD + SMS Voting](https://github.com/EmmanuelMmanda/USSD-and-SMS-Voting-System--DRF-API)
+
+## 🤝 Work with me
+
+Based in Tanzania, open to work across borders. If you’re bringing an AI prototype into daily use, building an Android product, or connecting software to an existing business system, [tell me what needs to work](mailto:luneya17@gmail.com).
+
+🎹 Outside work, I play piano and trumpet. 🎺
