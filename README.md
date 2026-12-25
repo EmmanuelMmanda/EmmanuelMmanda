@@ -56,7 +56,7 @@ Django · Django REST Framework · Laravel · Node.js · React & React Native ·
 **AI & machine learning**
 
 <p align="left">
-  <a href="https://openai.com/"><img src="https://cdn.simpleicons.org/openai/20A37F" width="36" height="36" alt="OpenAI" title="OpenAI" /></a>
+  <a href="https://openai.com/"><img src="assets/openai-skill.svg" width="36" height="36" alt="OpenAI" title="OpenAI" /></a>
   <a href="https://www.anthropic.com/"><img src="https://cdn.simpleicons.org/anthropic/D97757" width="36" height="36" alt="Anthropic / Claude" title="Anthropic / Claude" /></a>
   <a href="https://ai.google.dev/"><img src="https://cdn.simpleicons.org/googlegemini/6579D4" width="36" height="36" alt="Google Gemini" title="Google Gemini" /></a>
 </p>
